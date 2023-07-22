@@ -75,6 +75,23 @@ Below is an example of a category that you can use to add your own categories.
 
 ```
 
+### Developers Adding Items, Categories, or Individual Items at Runtime
+Using Nautilus' `Mod Message System` you can use add your own items to categories, create new categories, and add to the individual items list.
+
+For the Recipient field use: `com.chadlymasterson.autosortlockers`.
+
+Whenever it mentions `string techtype`, this means the returned value from `TechType.ToString()`. For example, if we were to use `TechType.CreepvinePiece`, you would instead use `CreepvinePiece`.
+
+| Subject           | Args                                   |
+| :---------------  | :------------------------------------: |
+| AddEntry          | `string categoryName, string techtype` |
+| AddCategory       | `string categoryName`                  |
+| AddIndividualItem | `string techtype`                      |
+
+### Examples from BrineBlade
+
+``
+
 ### Table of TechTypes
 
 <table width="100% !important; display: inline-table;">
