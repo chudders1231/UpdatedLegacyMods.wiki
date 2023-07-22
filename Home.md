@@ -13,6 +13,6 @@ This wiki is designed to give additional information about the mods when there i
  <tr>
   <th><a href="https://github.com/chudders1231/UpdatedLegacyMods/tree/master/AutosortLockers">Autosort Lockers</a></th>
   <th>Automatically sort and distribute items to designated lockers throughout your base.</th>
-  <th><a href="https://github.com/chudders1231/UpdatedLegacyMods/wiki/Autosort-Lockers" style="width:25%;">Autosort Lockers</a></th>
+  <th><a href="https://github.com/chudders1231/UpdatedLegacyMods/wiki/Autosort-Lockers" style="width:25% !important;">Autosort Lockers</a></th>
  </tr>
 </table> 
