@@ -51,5 +51,3 @@ All config options can be changed ingame via the in-game mod options menu.
   <th>Sets how tall the inventory is of the Standing Autosort Receptacle</th>
  </tr>
 </table>
-
-<style></style>
