@@ -24,30 +24,32 @@ All config options can be changed ingame via the in-game mod options menu.
  </tr>
  <tr>
   <th>Show All Items</th>
-  <th>Description</th>
+  <th>Whether to show all items in the item filters section of the filter picker menu, or to show a select few</th>
  </tr>
  <tr>
   <th>Autosort Width Size</th>
-  <th>Description</th>
+  <th>Sets how wide the inventory is of the Autosort Distributor</th>
  </tr>
  <tr>
   <th>Autosort Height Size</th>
-  <th>Description</th>
+  <th>Sets how tall the inventory is of the Autosort Distributor</th>
  </tr>
  <tr>
   <th>Receptacle Width Size</th>
-  <th>Description</th>
+  <th>Sets how wide the inventory is of the Autosort Receptacle</th>
  </tr>
  <tr>
   <th>Receptacle Height Size</th>
-  <th>Description</th>
+  <th>Sets how tall the inventory is of the Autosort Receptacle</th>
  </tr>
  <tr>
   <th>Standing Receptacle Width Size</th>
-  <th>Description</th>
+  <th>Sets how wide the inventory is of the Standing Autosort Receptacle</th>
  </tr>
  <tr>
   <th>Standign Receptacle Height Size</th>
-  <th>Description</th>
+  <th>Sets how tall the inventory is of the Standing Autosort Receptacle</th>
  </tr>
 </table>
+
+<style></style>
