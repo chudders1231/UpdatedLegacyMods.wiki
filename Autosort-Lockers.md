@@ -9,30 +9,18 @@ Autosort Unloaders act similarly to Autosort Distributors as it will sort and di
 
 ### Config Options
 All config options can be changed ingame via the in-game mod options menu.
-
-<table>
+<table width="100%">
  <tr>
-  <th width="20%">Mod Name</th>
-  <th width="80%">Description</th>
- </tr>
- <tr>
-  <th width="20%"><a href="https://github.com/chudders1231/UpdatedLegacyMods/tree/master/AutosortLockers">Autosort Lockers</a></th>
-  <th width="80%">Automatically sort and distribute items to designated lockers throughout your base.</th>
- </tr>
-</table> 
-
-<table>
- <tr width="100%">
   <th>Option</th>
   <th>Description</th>
  </tr>
  <tr>
   <th>Easy Build Recipe</th>
-  <th>Description</th>
+  <th>Will change the recipe of all lockers to a trivial recipe instead.</th>
  </tr>
  <tr>
   <th>Sort Interval</th>
-  <th>Description</th>
+  <th>Will change how long it takes in-between sorting items</th>
  </tr>
  <tr>
   <th>Show All Items</th>
