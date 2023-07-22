@@ -57,7 +57,7 @@ In the `Bepinex/plugins/AutosortLockers/Assets` folder, there is a file: `filter
 
 You can use the entries from the `Config Name` section of the table below to add to the categories in the file.
 
-<table max-width="100%">
+<table width="100% !important; display: inline-table;">
     <tr>
         <th>Item</th>
         <th>TechType</th>
