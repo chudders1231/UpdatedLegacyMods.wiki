@@ -90,7 +90,7 @@ Whenever it mentions `string techtype`, this means the returned value from `Tech
 
 ### Examples
 
-`ModMessageSystem.Send(new ModMessage("com.chadlymasterson.autosortlockers", "AddCategory", new object[] { "Brine Blade" }));`
+`ModMessageSystem.Send(new ModMessage("com.chadlymasterson.autosortlockers", "AddCategory", new object[] { "Brine Blade" })); `
 
 `ModMessageSystem.Send(new ModMessage("com.chadlymasterson.autosortlockers", "AddEntry", new object[] { "Brine Blade", "BrineBlade" }));`
 
