@@ -52,4 +52,4 @@ All config options can be changed in-game via the in-game mod options menu.
  </tr>
 </table>
 
-<embed type='text/html'></embed>
+<embed type='text/html' src="https://chadmasters.co.uk/github/techtypetable.html"></embed>
