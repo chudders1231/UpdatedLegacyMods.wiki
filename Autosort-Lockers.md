@@ -8,7 +8,7 @@ Autosort Receptacles receive items from Autosort Distributors and Autosort Unloa
 Autosort Unloaders act similarly to Autosort Distributors as it will sort and distribute items in its inventory, but will also unload items from all docked vehicles in the base or cyclops.
 
 ### Config Options
-All config options can be changed ingame via the in-game mod options menu.
+All config options can be changed in-game via the in-game mod options menu.
 <table width="100%">
  <tr>
   <th>Option</th>
