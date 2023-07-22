@@ -12,8 +12,8 @@ All config options can be changed ingame via the in-game mod options menu.
 
 <table>
  <tr>
-  <th>Mod Name</th>
-  <th>Description</th>
+  <th width="20%">Mod Name</th>
+  <th width="80%">Description</th>
  </tr>
  <tr>
   <th><a href="https://github.com/chudders1231/UpdatedLegacyMods/tree/master/AutosortLockers">Autosort Lockers</a></th>
