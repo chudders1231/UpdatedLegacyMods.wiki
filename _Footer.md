@@ -1,1 +1,1 @@
-If there is anything you need help with, please dm @chadlymasterson on discord.
+If there is anything you need help with, please dm / mention @chadlymasterson in the Subnautica Modding Discord.
