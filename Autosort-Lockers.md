@@ -12,7 +12,7 @@ All config options can be changed ingame via the in-game mod options menu.
 <table>
  <tr>
   <th>Option</th>
-  <th>Descrition</th>
+  <th>Description</th>
  </tr>
 
 </table>
