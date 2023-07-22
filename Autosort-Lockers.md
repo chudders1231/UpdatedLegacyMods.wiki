@@ -10,7 +10,7 @@ Autosort Unloaders act similarly to Autosort Distributors as it will sort and di
 ### Config Options
 All config options can be changed ingame via the in-game mod options menu.
 <table>
- <tr>
+ <tr width="100%">
   <th>Option</th>
   <th>Description</th>
  </tr>
