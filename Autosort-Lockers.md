@@ -55,7 +55,38 @@ All config options can be changed in-game via the in-game mod options menu.
 ## Filter Entries
 In the `Bepinex/plugins/AutosortLockers/Assets` folder, there is a file: `filter.json`.
 
+If you find errors after adding any new entries, or after adding a new category, just delete the `filter.json` file and restart the game.
+
 You can use the entries from the `Config Name` section of the table below to add to the categories in the file.
+
+### Adding a new category
+Below is an example of a category that you can use to add your own categories.
+
+```  
+   {
+    "Category": "Fish",
+    "Types": [
+      "Bladderfish",
+      "Boomerang",
+      "LavaBoomerang",
+      "Eyeye",
+      "LavaEyeye",
+      "GarryFish",
+      "HoleFish",
+      "Hoopfish",
+      "Spinefish",
+      "Hoverfish",
+      "Oculus",
+      "Peeper",
+      "Reginald",
+      "Spadefish",
+      "Floater"
+    ]
+   },
+
+```
+
+### Table of TechTypes
 
 <table width="100% !important; display: inline-table;">
     <tr>
