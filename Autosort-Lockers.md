@@ -14,5 +14,40 @@ All config options can be changed ingame via the in-game mod options menu.
   <th>Option</th>
   <th>Description</th>
  </tr>
-
+ <tr>
+  <th>Easy Build Recipe</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <th>Sort Interval</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <th>Show All Items</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <th>Autosort Width Size</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <th>Autosort Height Size</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <th>Receptacle Width Size</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <th>Receptacle Height Size</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <th>Standing Receptacle Width Size</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <th>Standign Receptacle Height Size</th>
+  <th>Description</th>
+ </tr>
 </table>
