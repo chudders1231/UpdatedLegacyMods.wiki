@@ -1,4 +1,4 @@
-### About Autosort Lockers
+## About Autosort Lockers
 Autosort lockers brings a method of sorting and organising your resources using Autosort Distributors, Autosort Receptacles, and Autosort Unloaders.
 
 Autosort Distributors sort items that is deposited into it's inventory into Autosort Receptacles in a base or cyclops. This is achieved by applying filters to the Autosort Receptacles.
@@ -6,3 +6,13 @@ Autosort Distributors sort items that is deposited into it's inventory into Auto
 Autosort Receptacles receive items from Autosort Distributors and Autosort Unloaders based on the current applied filters. Typically the receptacles will start by accepting any and all items until filters are changed.
 
 Autosort Unloaders act similarly to Autosort Distributors as it will sort and distribute items in its inventory, but will also unload items from all docked vehicles in the base or cyclops.
+
+### Config Options
+All config options can be changed ingame via the in-game mod options menu.
+<table>
+ <tr>
+  <th>Option</th>
+  <th>Descrition</th>
+ </tr>
+
+</table>
