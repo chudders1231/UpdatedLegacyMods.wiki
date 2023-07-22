@@ -88,11 +88,13 @@ Whenever it mentions `string techtype`, this means the returned value from `Tech
 | AddCategory       | `string categoryName`                  |
 | AddIndividualItem | `string techtype`                      |
 
-### Examples from BrineBlade
+### Examples
 
 `ModMessageSystem.Send(new ModMessage("com.chadlymasterson.autosortlockers", "AddCategory", new object[] { "Brine Blade" }));`
+
 `ModMessageSystem.Send(new ModMessage("com.chadlymasterson.autosortlockers", "AddEntry", new object[] { "Brine Blade", "BrineBlade" }));`
-`ModMessageSystem.Send(new ModMessage("com.chadlymasterson.autosortlockers", "AddEntry", new object[] { "Brine Blade", "ConcentratedBrine" }));`
+
+`ModMessageSystem.Send(new ModMessage("com.chadlymasterson.autosortlockers", "AddIndividualItem", new object[] { "ConcentratedBrine" }));`
 
 ### Table of TechTypes
 
