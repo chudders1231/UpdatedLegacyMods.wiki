@@ -16,8 +16,8 @@ All config options can be changed ingame via the in-game mod options menu.
   <th width="80%">Description</th>
  </tr>
  <tr>
-  <th><a href="https://github.com/chudders1231/UpdatedLegacyMods/tree/master/AutosortLockers">Autosort Lockers</a></th>
-  <th>Automatically sort and distribute items to designated lockers throughout your base.</th>
+  <th width="20%"><a href="https://github.com/chudders1231/UpdatedLegacyMods/tree/master/AutosortLockers">Autosort Lockers</a></th>
+  <th width="80%">Automatically sort and distribute items to designated lockers throughout your base.</th>
  </tr>
 </table> 
 
