@@ -64,23 +64,12 @@ Below is an example of a category that you can use to add your own categories.
 
 ```  
    {
-    "Category": "Fish",
+    "Category": "New Category Name",
     "Types": [
       "Bladderfish",
-      "Boomerang",
-      "LavaBoomerang",
-      "Eyeye",
-      "LavaEyeye",
-      "GarryFish",
-      "HoleFish",
-      "Hoopfish",
-      "Spinefish",
-      "Hoverfish",
-      "Oculus",
-      "Peeper",
-      "Reginald",
-      "Spadefish",
-      "Floater"
+      "Titanium",
+      "Quartz",
+      "CreepvinePiece"
     ]
    },
 
