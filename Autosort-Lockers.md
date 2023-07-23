@@ -76,9 +76,9 @@ Below is an example of a category that you can use to add your own categories.
 ```
 
 ### Developers Adding Items, Categories, or Individual Items at Runtime
-Using Nautilus' `Mod Message System` you can use add your own items to categories, create new categories, and add to the individual items list.
+Using Unity's built in messaging system you can use add your own items to categories, create new categories, and add to the individual items list.
 
-For the Recipient field use: `com.chadlymasterson.autosortlockers`.
+You must add Autosort Lockers as a Soft Dependency `[BepInDependency("com.chadlymasterson.autosortlockers", DependencyFlags.SoftDependency)]`.
 
 Whenever it mentions `string techtype`, this means the returned value from `TechType.ToString()`. For example, if we were to use `TechType.CreepvinePiece`, you would instead use `CreepvinePiece`.
 
@@ -90,11 +90,11 @@ Whenever it mentions `string techtype`, this means the returned value from `Tech
 
 ### Examples
 
-`ModMessageSystem.Send(new ModMessage("com.chadlymasterson.autosortlockers", "AddCategory", new object[] { "Brine Blade" })); `
+`SendMessage("AutosortLockersAddCategory", new[] { "Brine Blade" }, SendMessageOptions.DontRequireReceiver);`
 
-`ModMessageSystem.Send(new ModMessage("com.chadlymasterson.autosortlockers", "AddEntry", new object[] { "Brine Blade", "BrineBlade" }));`
+`SendMessage("AutosortLockersAddEntry", new[] { "Brine Blade", "BrineBlade" }, SendMessageOptions.DontRequireReceiver);`
 
-`ModMessageSystem.Send(new ModMessage("com.chadlymasterson.autosortlockers", "AddIndividualItem", new object[] { "ConcentratedBrine" }));`
+`SendMessage("AutosortLockersAddEntry", new[] { "Brine Blade", "ConcentratedBrine" }, SendMessageOptions.DontRequireReceiver);`
 
 ### Table of TechTypes
 
